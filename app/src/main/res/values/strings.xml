@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Skydive</string>
+    <string name="accessibility_service_label">Skydive Screen Assistant</string>
+    <string name="accessibility_service_description">Reads visible on-screen layout (password fields are redacted) and performs user-requested taps, text entry, scrolling, and navigation with safety confirmations before sensitive actions.</string>
+    <string name="overlay_channel_name">Skydive Assistant Overlay</string>
+    <string name="overlay_channel_description">Keeps the floating Skydive bubble, highlight overlay, and emergency Stop button active during sessions.</string>
+</resources>

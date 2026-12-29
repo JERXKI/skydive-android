@@ -1,0 +1,6 @@
+<resources>
+    <color name="skydive_bg">#0B1020</color>
+    <color name="skydive_surface">#121933</color>
+    <color name="skydive_accent">#38BDF8</color>
+    <color name="skydive_indigo">#6366F1</color>
+</resources>
